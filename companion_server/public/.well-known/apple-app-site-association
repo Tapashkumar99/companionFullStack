@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "ZYVXW36Q5V.com.companion.application",
+        "paths": [
+          "/news/*",
+          "/profile"
+        ]
+      }
+    ]
+  }
+}

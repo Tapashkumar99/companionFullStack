@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.companion_app_a",
+      "sha256_cert_fingerprints": [
+        "16:8F:DD:61:A0:82:11:8E:B1:E2:48:D9:FE:F3:51:68:F0:22:BD:F4:D9:E0:B4:E6:70:2B:51:30:0B:A5:BE:20",
+        "fa:c6:17:45:dc:09:03:78:6f:b9:ed:e6:2a:96:2b:39:9f:73:48:f0:bb:6f:89:9b:83:32:66:75:91:03:3b:9c",
+        "10:9b:e8:51:53:83:7e:41:81:1c:a4:c6:71:be:66:c7:a2:83:8c:48:fe:dc:df:72:40:e6:be:74:8a:53:37:6f"
+      ]
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "automatic",
+
+  // Indentation settings for all languages
+  "editor.tabSize": 4,
+  "editor.insertSpaces": true,
+
+  // Optional: Prettier or ESLint settings for formatting
+  "prettier.tabWidth": 4,
+  "prettier.useTabs": false,
+  "editor.formatOnSave": true
+}

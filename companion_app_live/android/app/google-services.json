@@ -1,0 +1,130 @@
+{
+  "project_info": {
+    "project_number": "607516425473",
+    "project_id": "companion-849a7",
+    "storage_bucket": "companion-849a7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607516425473:android:d58adb4a152c168229af00",
+        "android_client_info": {
+          "package_name": "com.companion_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "607516425473-a49codj0gc4h8hc0m8uumhg3f6qaeafs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.companion_app",
+            "certificate_hash": "b9f90da9456a3e9a27f37124a82839df1588d9a7"
+          }
+        },
+        {
+          "client_id": "607516425473-b6frh4ouocd8je14ns4ion9nmnci6g2g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.companion_app",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "607516425473-laaol04hcegl995n3lge8em5bp681uut.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.companion_app",
+            "certificate_hash": "2075064d917e0379d04a0bb16bf14211ea503825"
+          }
+        },
+        {
+          "client_id": "607516425473-bd8mmar5mevf5f1ndjrvtkru7h2rdck1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI9TIOrx5R8QdZCkDemjt4G65SWucw8fk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "607516425473-bd8mmar5mevf5f1ndjrvtkru7h2rdck1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "607516425473-ib3a6b83qhuign8o5j56k69kt6r37dmh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.companion.application"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607516425473:android:99c1d4c9a92e40a929af00",
+        "android_client_info": {
+          "package_name": "com.companion_app_a"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "607516425473-4a9lu3rnh9bm41bs63cnea6sijmk0fgo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.companion_app_a",
+            "certificate_hash": "b9f90da9456a3e9a27f37124a82839df1588d9a7"
+          }
+        },
+        {
+          "client_id": "607516425473-o3h4bep8lkochh4orltah5qvbeda6uq4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.companion_app_a",
+            "certificate_hash": "2075064d917e0379d04a0bb16bf14211ea503825"
+          }
+        },
+        {
+          "client_id": "607516425473-sdnv7ub378ea32lkd9mm3ensk3o9uf69.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.companion_app_a",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "607516425473-bd8mmar5mevf5f1ndjrvtkru7h2rdck1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI9TIOrx5R8QdZCkDemjt4G65SWucw8fk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "607516425473-bd8mmar5mevf5f1ndjrvtkru7h2rdck1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "607516425473-ib3a6b83qhuign8o5j56k69kt6r37dmh.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.companion.application"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
